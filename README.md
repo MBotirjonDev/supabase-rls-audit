@@ -199,8 +199,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Part of a toolkit
 
-Four zero-dependency agent skills that share the same lead → validate → report workflow.
-They work well together on a typical Flutter + Supabase + Telegram stack.
+Five zero-dependency agent skills that share the same lead → validate → report workflow.
+They work well together on a typical Flutter + Supabase + Telegram stack, and on the AI agents you build it with.
 
 | Skill | What it covers |
 |---|---|
@@ -208,6 +208,7 @@ They work well together on a typical Flutter + Supabase + Telegram stack.
 | [Telegram Mini App Audit](https://github.com/MBotirjonDev/telegram-miniapp-audit) | Security audit for Telegram bots and Mini Apps: initData, bot tokens, webhooks, payments |
 | **[Supabase RLS Audit](https://github.com/MBotirjonDev/supabase-rls-audit)** (you are here) | Row Level Security audit: open tables, weak policies, definer views and functions, storage |
 | [Flutter Release Checker](https://github.com/MBotirjonDev/flutter-release-checker) | Finds what gets Flutter apps rejected by Google Play and the App Store |
+| [MCP Security Audit](https://github.com/MBotirjonDev/mcp-security-audit) | MCP servers and configs, agent rules files, prompt injection, agent permissions |
 
 ## Star history
 
